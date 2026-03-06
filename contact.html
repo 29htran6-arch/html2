@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLLECTIVE | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-links-container">
+            <a href="index.html">Home</a>
+            <a href="photo.html">Photography</a>
+            <a href="design.html">Design</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="contact-form-container" id="contact-content">
+            <div id="form-wrapper">
+                <h1>Start the Conversation</h1>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" class="form-input" placeholder="FULL NAME" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-input" placeholder="EMAIL ADDRESS" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input" rows="5" placeholder="TELL US ABOUT YOUR PROJECT" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+
+            <div id="thank-you-message" style="display: none; opacity: 0;">
+                <h1 style="font-size: 5rem; margin-top: 100px;">Thank You.</h1>
+                <p style="letter-spacing: 0.5em; color: #7a7a7a; text-transform: uppercase; margin-top: 20px;">
+                    Your message has been received.<br>We will reach out shortly.
+                </p>
+                <a href="index.html" class="submit-button" style="display: inline-block; margin-top: 50px; text-decoration: none; width: auto; padding: 20px 60px;">Return Home</a>
+            </div>
+        </div>
+
+        <footer style="padding: 100px 0; text-align: center; border-top: 1px solid #e2e2e2; margin-top: 100px;">
+            <p style="font-size: 0.7rem; letter-spacing: 0.3em; color: #7a7a7a;">
+                AVAILABLE WORLDWIDE &copy; 2026 COLLECTIVE STUDIO
+            </p>
+        </footer>
+    </main>
+
+    <script>
+        const contactForm = document.getElementById('contact-form');
+        const formWrapper = document.getElementById('form-wrapper');
+        const thankYou = document.getElementById('thank-you-message');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevents page reload
+            
+            // Fade out form
+            formWrapper.style.transition = "opacity 0.8s cubic-bezier(0.85, 0, 0.15, 1)";
+            formWrapper.style.opacity = "0";
+            
+            setTimeout(() => {
+                formWrapper.style.display = "none";
+                
+                // Show Thank You
+                thankYou.style.display = "block";
+                setTimeout(() => {
+                    thankYou.style.transition = "opacity 1s cubic-bezier(0.85, 0, 0.15, 1)";
+                    thankYou.style.opacity = "1";
+                }, 50);
+            }, 800);
+        });
+    </script>
+
+<script>
+    window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        // If you scroll more than 50px, add the class. Otherwise, remove it.
+        if (window.scrollY > 50) {
+            nav.classList.add('nav-scrolled');
+        } else {
+            nav.classList.remove('nav-scrolled');
+        }
+    });
+</script>
+
+</body>
+</html> 

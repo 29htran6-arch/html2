@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Collective Studio - Visual Design Portfolio Expansion 2026">
+    <link rel="stylesheet" href="style.css">
+    <title>COLLECTIVE | Design</title>
+    <style>
+        /* Force all links to stay black and ignore browser purple defaults */
+        a, a:visited, a:active { color: #121212 !important; text-decoration: none; }
+    </style>
+</head>
+
+<div id="lightbox-overlay" class="lightbox" onclick="window.location.hash='#'">
+    <img id="full-img" src="" alt="Full View">
+    <p style="position: absolute; bottom: 20px; color: #fff; font-size: 0.7rem; letter-spacing: 0.2em;">CLICK ANYWHERE TO CLOSE</p>
+</div>
+
+<body>
+
+    <nav>
+        <div class="nav-links-container">
+            <a href="index.html">Home</a>
+            <a href="photo.html">Photography</a>
+            <a href="design.html">Design</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>  
+
+    <main class="gallery-container" style="display: flex; flex-direction: column; gap: 180px; padding: 100px 8%;">
+        
+        <section class="project-row" style="display: flex; align-items: center; justify-content: space-between; gap: 80px; width: 100%;">
+            <div class="project-image-box" style="flex: 1.4; aspect-ratio: 3 / 2; overflow: hidden; background-color: #000;">
+    <a href="#lightbox-overlay" onclick="document.getElementById('full-img').src=this.querySelector('img').src">
+        <img src="p1.jpg" alt="Spider Spin" style="width: 100%; height: 100%; object-fit: cover; cursor: zoom-in;">
+    </a>
+                </div>
+            <div class="project-text-box" style="flex: 1;">
+                <span class="category">01 / Photography</span>
+                <h2>Spider Spin</h2>
+                <p>A small spider crouches on the ground, its face lost in the glare of the light, no web in sight.</p>
+            </div>
+        </section>
+
+        <section class="project-row" style="display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 80px; width: 100%;">
+            <div class="project-image-box" style="flex: 1.4; aspect-ratio: 2 / 3; overflow: hidden; background-color: #000;">
+    <a href="#lightbox-overlay" onclick="document.getElementById('full-img').src=this.querySelector('img').src">
+        <img src="p2.jpg" alt="Popcorn Sky" style="width: 100%; height: 100%; object-fit: cover; cursor: zoom-in;">
+    </a>
+                </div>
+            <div class="project-text-box" style="flex: 1;">
+                <span class="category">02 / Photography</span>
+                <h2>Popcorn Sky</h2>
+                <p>A wide sky filled with soft, puffy clouds spreads across a deep blue background. The bright sun peeks through, creating a dreamy look over the neighborhood below, where power lines and distant rooftops line the horizon.</p>
+            </div>
+        </section>
+
+        <section class="project-row" style="display: flex; align-items: center; justify-content: space-between; gap: 80px; width: 100%;">
+            <div class="project-image-box" style="flex: 1.4; aspect-ratio: 3 / 2; overflow: hidden; background-color: #000;">
+    <a href="#lightbox-overlay" onclick="document.getElementById('full-img').src=this.querySelector('img').src">
+        <img src="p3.jpg" alt="Roach Colony in the Wild" style="width: 100%; height: 100%; object-fit: cover; cursor: zoom-in;">
+    </a>
+                </div>
+            <div class="project-text-box" style="flex: 1;">
+                <span class="category">03 / Photography</span>
+                <h2>Roach Colony in the Wild</h2>
+                <p>Green leaves and thin branches surround them, making it look like a natural little home. The cockroaches are all packed together, showing how social they are and making the scene feel alive and moving.</p>
+            </div>
+        </section>
+
+        <section class="project-row" style="display: flex; flex-direction: row-reverse; align-items: center; justify-content: space-between; gap: 80px; width: 100%;">
+            <div class="project-image-box" style="flex: 1.4; aspect-ratio: 2 / 3; overflow: hidden; background-color: #000;">
+    <a href="#lightbox-overlay" onclick="document.getElementById('full-img').src=this.querySelector('img').src">
+        <img src="p4.jpg" alt="Linear Contrast" style="width: 100%; height: 100%; object-fit: cover; cursor: zoom-in;">
+    </a>
+                </div>
+            <div class="project-text-box" style="flex: 1;">
+                <span class="category">04 / Photography</span>
+                <h2>Linear Contrast</h2>
+                <p>A group of vertical PVC pipes runs down a rough wall. Strong sunlight hits the wall at an angle, leaving part of it bright and the rest in shadow. The contrast between light and dark turns ordinary pipes into something that looks like abstract art.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer style="padding: 120px 0; text-align: center; border-top: 1px solid #121212; margin-top: 100px;">
+        <p style="font-size: 0.7rem; letter-spacing: 0.5em; font-weight: 800;">COLLECTIVE STUDIO &copy; 2026 &mdash; ALL RIGHTS RESERVED</p>
+    </footer>
+
+<script>
+    window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        // If you scroll more than 50px, add the class. Otherwise, remove it.
+        if (window.scrollY > 50) {
+            nav.classList.add('nav-scrolled');
+        } else {
+            nav.classList.remove('nav-scrolled');
+        }
+    });
+</script>
+
+</body>
+</html>

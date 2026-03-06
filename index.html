@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COLLECTIVE | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-links-container">
+            <a href="index.html">Home</a>
+            <a href="photo.html">Photography</a>
+            <a href="design.html">Design</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="slider-viewport">
+            <div class="slides-wrapper home-animation">
+                <img src="h1.jpg" alt="Home Slide 1">
+                <img src="h2.jpg" alt="Home Slide 2">
+                <img src="h3.jpg" alt="Home Slide 3">
+                <img src="h4.jpg" alt="Home Slide 4">
+                <img src="h5.jpg" alt="Home Slide 5">
+            </div>
+        </div>
+
+        <a href="about.html" class="row-container">
+            <section class="row-content">
+                <h1>Welcome</h1>
+                <p>Establishing the New Aesthetic</p>
+            </section>
+        </a>
+
+        <a href="about.html" class="row-container">
+            <section class="row-content">
+                <h1>Our Studio</h1>
+                <p>Crafting Moments into Memories</p>
+            </section>
+        </a>
+
+        <a href="about.html" class="row-container">
+            <section class="row-content">
+                <h1>Philosophy</h1>
+                <p>Minimalism with Intention</p>
+            </section>
+        </a>
+    </main>
+
+<script>
+    window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        // If you scroll more than 50px, add the class. Otherwise, remove it.
+        if (window.scrollY > 50) {
+            nav.classList.add('nav-scrolled');
+        } else {
+            nav.classList.remove('nav-scrolled');
+        }
+    });
+</script>
+
+</body>
+</html>
